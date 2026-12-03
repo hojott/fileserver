@@ -1,5 +1,4 @@
-FROM python:3.10-alpine3.16
-LABEL maintainer="Sakari Marttinen <sakkenino@gmail.com>"
+FROM python:3.15-alpine3.24
 
 WORKDIR /app
 
